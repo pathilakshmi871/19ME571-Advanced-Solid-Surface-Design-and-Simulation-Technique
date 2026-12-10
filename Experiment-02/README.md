@@ -14,7 +14,8 @@
 [Upload screenshots to the Screenshots folder and embed them here.]
 
 ## CAD / Simulation Files
-- `212224080027 exp2 A.1.stp` — uploaded project file.
+- `212224080027 exp2 A.1.stp` — CAD file supplied in this chat.
+- `212224080027 exp2 A.1_(1).stp` — second supplied version; compare before choosing the final one.
 
 ## Result
 [Add observations and conclusion.]
