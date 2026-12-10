@@ -15,4 +15,7 @@ The Experiment 03 STEP model has been supplied and linked below. The precise des
 
 ## CAD / Simulation File
 
+> **Upload status:** The binary CAD file is not yet present in this repository. The download link below becomes active after the file is added at that path.
+
+
 [Open or download the uploaded file](https://github.com/pathilakshmi871/part-design-1/blob/main/Experiment-03/212224080027%20exp3%20A.1.stp)

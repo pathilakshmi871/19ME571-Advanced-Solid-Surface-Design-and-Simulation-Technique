@@ -15,4 +15,7 @@ A STEP file named for a circular surface exercise was supplied. The linked file 
 
 ## CAD / Simulation File
 
+> **Upload status:** The binary CAD file is not yet present in this repository. The download link below becomes active after the file is added at that path.
+
+
 [Open or download the uploaded file](https://github.com/pathilakshmi871/part-design-1/blob/main/Experiment-04/212224080027%20surface%20circle%20A.1.stp)
