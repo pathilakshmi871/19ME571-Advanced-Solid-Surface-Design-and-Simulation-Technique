@@ -1,21 +1,25 @@
-# Experiment 08 – CATIA Part Modelling
+# Experiment 08 – Assembly Design: Cylindrical Shaft Assembly
 
 ## Aim
-To build and export a 3D mechanical component using CATIA solid-modelling features.
+To create a cylindrical shaft/roller assembly by positioning and constraining the shaft components in CATIA Assembly Design.
+
+## Software Required
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Assembly Design
 
 ## Procedure
-1. Create a new CATIA part and establish the required reference plane.
-2. Sketch the initial profile and apply dimensional constraints.
-3. Generate the base geometry with Pad, Revolve, or the feature appropriate to the design.
-4. Add the required details and finishing operations.
-5. Validate the geometry and export it as a STEP file.
+1. Create a new product and insert the shaft and associated cylindrical components.
+2. Arrange the components along a common axis.
+3. Apply concentric and other required assembly constraints.
+4. Check the alignment and relative positioning of the assembled components.
+5. Save the final assembly and inspect it in isometric view.
+
+## Output Screenshot
+![Experiment 08 – Cylindrical shaft assembly](Screenshots/Experiment-08.webp)
 
 ## Result
-The supplied Experiment 08 STEP model is linked below. Further design-specific details should be taken from the corresponding drawing or model feature tree.
+The cylindrical shaft assembly was created and displayed in CATIA Assembly Design.
 
 ## CAD / Simulation File
 
-> **Upload status:** The binary CAD file is not yet present in this repository. The download link below becomes active after the file is added at that path.
-
-
-[Open or download the uploaded file](https://github.com/pathilakshmi871/part-design-1/blob/main/Experiment-08/212224080027%20exp8%20A.1.stp)
+[Open or download the uploaded file](212224080027%20shaft%20assembly%20final%20A.1.stp)

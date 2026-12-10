@@ -1,21 +1,25 @@
-# Experiment 06 – Mechanical Link Assembly
+# Experiment 06 – Shape Design: Blended Transition Component
 
 ## Aim
-To create a mechanical link assembly in CATIA and export the assembled geometry.
+To create a smooth blended transition component using profile curves and surface/shape-design features in CATIA.
+
+## Software Required
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Generative Shape Design
 
 ## Procedure
-1. Create or import the individual link components.
-2. Open an assembly / product design environment and insert the required components.
-3. Position the components and apply assembly constraints to define their relative locations.
-4. Verify alignment, fit, and degrees of freedom.
-5. Save the assembly and export it as a STEP file.
+1. Open the Generative Shape Design workbench and create a new 3D Shape.
+2. Define the required base and upper profiles on suitable reference planes.
+3. Create the guide curves or boundary geometry for the transition.
+4. Generate the blended transition using an appropriate multi-section, sweep or blend surface feature.
+5. Inspect the surface shape and boundary continuity, then save the model.
+
+## Output Screenshot
+![Experiment 06 – Blended transition component](Screenshots/Experiment-06.webp)
 
 ## Result
-A STEP file identified as a link assembly was provided and is linked below. The detailed component list and constraints should be checked in the CAD assembly.
+The blended transition component was modelled and inspected in the CATIA shape-design environment.
 
 ## CAD / Simulation File
 
-> **Upload status:** The binary CAD file is not yet present in this repository. The download link below becomes active after the file is added at that path.
-
-
-[Open or download the uploaded file](https://github.com/pathilakshmi871/part-design-1/blob/main/Experiment-06/212224080027%20link%20assembly%20A.1.stp)
+[Open or download the uploaded file](212224080027%20exp8%20A.1.stp)

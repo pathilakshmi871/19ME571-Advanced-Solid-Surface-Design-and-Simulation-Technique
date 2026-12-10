@@ -1,21 +1,26 @@
-# Experiment 07 – CATIA Part Modelling
+# Experiment 07 – Assembly Design: Linkage Mechanism
 
 ## Aim
-To create a mechanical component in CATIA using sketch-based modelling and export the resulting solid model.
+To assemble the individual mechanical links and base components into a linkage mechanism using CATIA Assembly Design.
+
+## Software Required
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Assembly Design
 
 ## Procedure
-1. Create a new part and select the appropriate sketch plane.
-2. Draw and constrain the base profile.
-3. Build the solid using the required additive and subtractive features.
-4. Apply finishing features and inspect the final geometry.
-5. Export the model as a STEP file.
+1. Create a new product and insert the base plate and individual link components.
+2. Fix the base component in the assembly.
+3. Position the links and connecting members using the required assembly constraints.
+4. Apply suitable engineering connections or joint definitions where required.
+5. Check the relative positioning and movement of the linkage components.
+6. Save and inspect the completed assembly.
+
+## Output Screenshot
+![Experiment 07 – Linkage assembly](Screenshots/Experiment-07.webp)
 
 ## Result
-The supplied STEP file is labelled for Experiment 07 and is linked below. Exact component geometry and dimensions should be confirmed by opening the file.
+The mechanical linkage assembly was created with its base plate and connected link components positioned in CATIA Assembly Design.
 
 ## CAD / Simulation File
 
-> **Upload status:** The binary CAD file is not yet present in this repository. The download link below becomes active after the file is added at that path.
-
-
-[Open or download the uploaded file](https://github.com/pathilakshmi871/part-design-1/blob/main/Experiment-07/212224080027%20exp7%20A.1.stp)
+[Open or download the uploaded file](212224080027%20link%20assembly%20A.1.stp)

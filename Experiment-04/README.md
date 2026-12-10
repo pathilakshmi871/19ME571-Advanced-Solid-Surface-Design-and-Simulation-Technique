@@ -1,21 +1,28 @@
-# Experiment 04 – Surface Modelling: Circular Surface
+# Experiment 04 – Surface Design: Circular Dish with Central Hub
 
 ## Aim
-To create a surface feature using circular geometry and CATIA surface-modelling tools.
+To create a circular dish-shaped surface model with a raised central hub using CATIA surface and shape-design tools.
+
+## Software Required
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Generative Shape Design / surface-design tools
 
 ## Procedure
-1. Open the Generative Shape Design / surface-modelling workbench.
-2. Create a sketch or reference geometry defining the circular profile.
-3. Generate the surface using an appropriate surface feature, such as Fill, Extrude, Revolve, or a related operation, as required by the design.
-4. Inspect continuity, orientation, and surface boundaries.
-5. Save and export the resulting geometry as a STEP file.
+1. Open the surface-design workbench and create a new 3D Shape.
+2. Define the circular reference geometry for the dish.
+3. Create the dish profile and generate the circular surface using the appropriate surface or revolve operation.
+4. Create the central hub geometry and position it concentrically.
+5. Refine the surface boundaries and inspect the completed dish and hub in isometric view.
+6. Save the model.
+
+## Output Screenshot
+![Experiment 04 – Circular dish with central hub](Screenshots/Experiment-04.webp)
 
 ## Result
-A STEP file named for a circular surface exercise was supplied. The linked file is the exported surface model; the exact construction feature should be verified in CATIA.
+The circular dish-shaped model with a central hub was created and inspected in the 3DEXPERIENCE CATIA environment.
 
 ## CAD / Simulation File
 
-> **Upload status:** The binary CAD file is not yet present in this repository. The download link below becomes active after the file is added at that path.
+[Open or download the uploaded file](212224080027%20surface%20circle%20A.1.stp)
 
-
-[Open or download the uploaded file](https://github.com/pathilakshmi871/part-design-1/blob/main/Experiment-04/212224080027%20surface%20circle%20A.1.stp)
+[Open or download the alternate surface export](212224080027%20surface%203%20A.1.stp)

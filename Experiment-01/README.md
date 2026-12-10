@@ -1,21 +1,26 @@
-# Experiment 01 – CATIA Part Design: Basic Component Modelling
+# Experiment 01 – Solid Modelling: Stepped Base
 
 ## Aim
-To create a 3D mechanical component in CATIA Part Design using sketches and solid features, and export the finished model in STEP format.
+To create a stepped 3D solid component in CATIA Part Design using a base sketch and additive solid features.
+
+## Software Required
+- Dassault Systèmes 3DEXPERIENCE platform
+- CATIA Part Design
 
 ## Procedure
-1. Open CATIA / 3DEXPERIENCE and create a new part or 3D shape.
-2. Select a reference plane and create a 2D sketch representing the component profile.
-3. Apply geometric and dimensional constraints to define the sketch.
-4. Use solid features such as Pad, Pocket, Hole, Fillet, or Chamfer as required by the design.
-5. Inspect the finished model in isometric view and save/export it as a STEP file.
+1. Open CATIA Part Design and create a new 3D Shape.
+2. Select a reference plane and sketch the base profile of the component.
+3. Apply the required geometric and dimensional constraints.
+4. Use Pad to create the initial solid.
+5. Add the successive raised portions to form the stepped profile.
+6. Inspect the completed stepped base in isometric view and save the model.
+
+## Output Screenshot
+![Experiment 01 – Stepped base model](Screenshots/Experiment-01.webp)
 
 ## Result
-A 3D CAD part was prepared and exported in STEP format. The supplied filename identifies the file as an initial numbered model; its exact feature dimensions should be verified in the CAD application.
+The stepped-base solid model was created in CATIA Part Design and inspected in isometric view.
 
 ## CAD / Simulation File
 
-> **Upload status:** The binary CAD file is not yet present in this repository. The download link below becomes active after the file is added at that path.
-
-
-[Open or download the uploaded file](https://github.com/pathilakshmi871/part-design-1/blob/main/Experiment-01/212224080027-01%20A.1.stp)
+[Open or download the uploaded file](212224080027-01%20A.1.stp)

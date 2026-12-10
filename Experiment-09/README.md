@@ -1,21 +1,27 @@
-# Experiment 09 – Shaft Assembly
+# Experiment 09 – Static Structural Analysis: Simply Supported Beam
 
 ## Aim
-To assemble shaft-related mechanical components in CATIA and export the final assembly geometry.
+To prepare and perform a static structural analysis of a simply supported beam using the 3DEXPERIENCE structural simulation environment.
+
+## Software Required
+- Dassault Systèmes 3DEXPERIENCE platform
+- SIMULIA Structural Scenario / structural simulation tools
 
 ## Procedure
-1. Prepare or import the shaft and mating components.
-2. Create a new product / assembly and insert the parts.
-3. Apply concentric, coincident, contact, or offset constraints as appropriate.
-4. Check shaft alignment and component placement.
-5. Save and export the completed assembly as a STEP file.
+1. Open the supplied simply supported beam model in the structural simulation environment.
+2. Create or activate a structural analysis scenario.
+3. Assign the material to the beam model.
+4. Define the finite element model and generate the mesh.
+5. Apply the simply supported boundary conditions at the beam supports.
+6. Apply the load case shown in the model and run the static analysis.
+7. Review the available structural results and save the scenario.
+
+## Output Screenshot
+![Experiment 09 – Simply supported beam analysis](Screenshots/Experiment-09.webp)
 
 ## Result
-A file explicitly named “shaft assembly final” was supplied and is linked below. The exact shaft dimensions and component count are available in the CAD model, not in the filename.
+The simply supported beam structural-analysis model was prepared in the simulation environment with its mesh and analysis setup visible.
 
 ## CAD / Simulation File
 
-> **Upload status:** The binary CAD file is not yet present in this repository. The download link below becomes active after the file is added at that path.
-
-
-[Open or download the uploaded file](https://github.com/pathilakshmi871/part-design-1/blob/main/Experiment-09/212224080027%20shaft%20assembly%20final%20A.1.stp)
+[Open or download the uploaded file](212224080027%20simply%20support%20beam%20A.1.3dxml.zip)
