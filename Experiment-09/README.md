@@ -15,4 +15,7 @@ A file explicitly named “shaft assembly final” was supplied and is linked be
 
 ## CAD / Simulation File
 
+> **Upload status:** The binary CAD file is not yet present in this repository. The download link below becomes active after the file is added at that path.
+
+
 [Open or download the uploaded file](https://github.com/pathilakshmi871/part-design-1/blob/main/Experiment-09/212224080027%20shaft%20assembly%20final%20A.1.stp)

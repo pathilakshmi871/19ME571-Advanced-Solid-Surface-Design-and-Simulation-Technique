@@ -15,4 +15,7 @@ The supplied Experiment 08 STEP model is linked below. Further design-specific d
 
 ## CAD / Simulation File
 
+> **Upload status:** The binary CAD file is not yet present in this repository. The download link below becomes active after the file is added at that path.
+
+
 [Open or download the uploaded file](https://github.com/pathilakshmi871/part-design-1/blob/main/Experiment-08/212224080027%20exp8%20A.1.stp)

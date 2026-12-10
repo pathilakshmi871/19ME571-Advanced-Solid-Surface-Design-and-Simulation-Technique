@@ -15,4 +15,7 @@ A STEP file identified as a link assembly was provided and is linked below. The 
 
 ## CAD / Simulation File
 
+> **Upload status:** The binary CAD file is not yet present in this repository. The download link below becomes active after the file is added at that path.
+
+
 [Open or download the uploaded file](https://github.com/pathilakshmi871/part-design-1/blob/main/Experiment-06/212224080027%20link%20assembly%20A.1.stp)
