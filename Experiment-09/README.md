@@ -1,20 +1,18 @@
-# Experiment 09
+# Experiment 09 – Shaft Assembly
 
 ## Aim
-[Add the aim of this experiment.]
-
-## Software Required
-- Dassault Systèmes 3DEXPERIENCE
-- CATIA / relevant simulation workbench
+To assemble shaft-related mechanical components in CATIA and export the final assembly geometry.
 
 ## Procedure
-[Add the modelling or simulation procedure.]
-
-## Output
-[Upload screenshots to the Screenshots folder and embed them here.]
-
-## CAD / Simulation Files
-- `212224080027 shaft assembly final A.1.stp` — uploaded project file.
+1. Prepare or import the shaft and mating components.
+2. Create a new product / assembly and insert the parts.
+3. Apply concentric, coincident, contact, or offset constraints as appropriate.
+4. Check shaft alignment and component placement.
+5. Save and export the completed assembly as a STEP file.
 
 ## Result
-[Add observations and conclusion.]
+A file explicitly named “shaft assembly final” was supplied and is linked below. The exact shaft dimensions and component count are available in the CAD model, not in the filename.
+
+## CAD / Simulation File
+
+[Open or download the uploaded file](https://github.com/pathilakshmi871/part-design-1/blob/main/Experiment-09/212224080027%20shaft%20assembly%20final%20A.1.stp)

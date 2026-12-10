@@ -1,20 +1,18 @@
-# Experiment 07
+# Experiment 07 – CATIA Part Modelling
 
 ## Aim
-[Add the aim of this experiment.]
-
-## Software Required
-- Dassault Systèmes 3DEXPERIENCE
-- CATIA / relevant simulation workbench
+To create a mechanical component in CATIA using sketch-based modelling and export the resulting solid model.
 
 ## Procedure
-[Add the modelling or simulation procedure.]
-
-## Output
-[Upload screenshots to the Screenshots folder and embed them here.]
-
-## CAD / Simulation Files
-- `212224080027 exp7 A.1.stp` — uploaded project file.
+1. Create a new part and select the appropriate sketch plane.
+2. Draw and constrain the base profile.
+3. Build the solid using the required additive and subtractive features.
+4. Apply finishing features and inspect the final geometry.
+5. Export the model as a STEP file.
 
 ## Result
-[Add observations and conclusion.]
+The supplied STEP file is labelled for Experiment 07 and is linked below. Exact component geometry and dimensions should be confirmed by opening the file.
+
+## CAD / Simulation File
+
+[Open or download the uploaded file](https://github.com/pathilakshmi871/part-design-1/blob/main/Experiment-07/212224080027%20exp7%20A.1.stp)

@@ -1,20 +1,18 @@
-# Experiment 05
+# Experiment 05 – Surface Modelling
 
 ## Aim
-[Add the aim of this experiment.]
-
-## Software Required
-- Dassault Systèmes 3DEXPERIENCE
-- CATIA / relevant simulation workbench
+To construct and export a 3D surface model using CATIA Generative Shape Design tools.
 
 ## Procedure
-[Add the modelling or simulation procedure.]
-
-## Output
-[Upload screenshots to the Screenshots folder and embed them here.]
-
-## CAD / Simulation Files
-- `212224080027 surface 3 A.1.stp` — uploaded project file.
+1. Open the surface-modelling workbench and create the required reference geometry.
+2. Sketch or define the profiles and guide curves needed for the intended surface.
+3. Use the appropriate surface-generation feature, such as Extrude, Revolve, Sweep, Multi-Section Surface, or Fill.
+4. Trim or join surfaces as required and inspect the resulting shape.
+5. Export the completed geometry in STEP format.
 
 ## Result
-[Add observations and conclusion.]
+The supplied file is named as a surface-modelling output and is linked below. Its exact surface-generation method is not identifiable from the filename alone.
+
+## CAD / Simulation File
+
+[Open or download the uploaded file](https://github.com/pathilakshmi871/part-design-1/blob/main/Experiment-05/212224080027%20surface%203%20A.1.stp)
