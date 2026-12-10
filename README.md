@@ -5,7 +5,7 @@
 **Course code:** 19ME571  
 **Software:** Dassault Systèmes 3DEXPERIENCE, CATIA and SIMULIA
 
-This repository contains the practical experiments completed in the user's 3DEXPERIENCE/CATIA slot. The experiment order and titles below follow the supplied CATIA output screenshots and CAD filenames, not the separate official syllabus order.
+This repository contains the practical experiments completed in the user's 3DEXPERIENCE/CATIA slot.
 
 ## Experiments
 
@@ -31,5 +31,3 @@ Each experiment folder contains its README, the corresponding CAD/simulation fil
 - CATIA Generative Shape Design
 - CATIA Assembly Design
 - SIMULIA Structural Scenario
-
-**Note:** Experiment 11 is intentionally retained without modification.
